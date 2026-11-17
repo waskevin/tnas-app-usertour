@@ -1,0 +1,9 @@
+services:
+  usertour:
+    image: 
+usertour/usertour
+:
+0.9.8
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
